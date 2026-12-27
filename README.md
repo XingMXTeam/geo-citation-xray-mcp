@@ -11,7 +11,7 @@ A free, hosted **Streamable HTTP MCP Server** + Web Console built for **Shopify 
 
 ## Why This Exists
 
-Most "GEO / AI visibility" dashboards charge \$95–\$250/mo for vanity Share-of-Voice charts — or run blog-style hygiene checks that tell a Shopify store to add an "author byline".
+Most "GEO / AI visibility" dashboards charge $95–$250/mo for vanity Share-of-Voice charts — or run blog-style hygiene checks that tell a Shopify store to add an "author byline".
 
 **GEO Citation X-Ray MCP** gives your coding agent real live diagnostics:
 
