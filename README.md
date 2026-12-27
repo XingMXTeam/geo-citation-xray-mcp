@@ -6,6 +6,22 @@ A free, hosted **Streamable HTTP MCP Server** + Web Console built for **Shopify 
 
 - **Web App (free, no sign-up):** https://maoxunxing.com/ai/geo-health-check/
 - **Remote MCP Endpoint (Streamable HTTP):** `https://maoxunxing.com/ai/api/mcp/`
+- **Official MCP Registry:** `io.github.XingMXTeam/geo-citation-xray-mcp` ([verify live](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.XingMXTeam/geo-citation-xray-mcp))
+
+---
+
+## Real-World Benchmark Findings (16 Live Sites Audited)
+
+We probed 16 well-known Shopify/DTC and SaaS sites with real AI search crawler User-Agents (`OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `Claude-SearchBot`):
+
+| Site | Track | Real-Bot Finding | Why `robots.txt` Alone Misses It |
+| :--- | :--- | :--- | :--- |
+| `ridge.com` | Shopify | **4/4 AI bots HTTP 403** | `robots.txt` allows AI bots, but Cloudflare WAF silently blocks them |
+| `bombas.com` | Shopify | **PerplexityBot & Claude-SearchBot HTTP 429** | OpenAI bots get 200, while Perplexity & Claude are silently rate-limited |
+| `gymshark.com` | Shopify | **Severe CSR blindspot** | Raw no-JS HTML has near-zero readable product copy |
+| `posthog.com` | SaaS | **Severe CSR blindspot** | Heavy client-side shell reduces extractable raw HTML copy |
+| `ugmonk.com` / `orbitkey.com` | Shopify | **45/100 AI shopping schema** | Missing `Product`/`Offer`, `MerchantReturnPolicy`, `OfferShippingDetails`, `AggregateRating` |
+| `cal.com` / `dub.co` / `tally.so` | SaaS | **100/100 SaaS readiness** | All 4 bots 200, SSR pricing, JSON-LD, and comparison pages intact |
 
 ---
 
