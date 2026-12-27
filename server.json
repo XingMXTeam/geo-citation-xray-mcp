@@ -1,16 +1,18 @@
 {
-  "name": "geo-citation-xray-mcp",
-  "version": "1.0.0",
-  "description": "Live AI recommendation X-Ray, 4-bot WAF probe, Shopify/SaaS readiness auditor, and drop-in GEO fix generator for Claude Code and Cursor.",
-  "homepage": "https://maoxunxing.com/ai/geo-health-check/",
-  "transport": {
-    "type": "streamable-http",
-    "url": "https://maoxunxing.com/ai/api/mcp/"
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.XingMXTeam/geo-citation-xray-mcp",
+  "title": "GEO Citation X-Ray",
+  "description": "Live AI recommendation X-Ray, 4-bot WAF probe & drop-in GEO fixes for Shopify and SaaS sites.",
+  "websiteUrl": "https://maoxunxing.com/ai/geo-health-check/",
+  "repository": {
+    "url": "https://github.com/XingMXTeam/geo-citation-xray-mcp",
+    "source": "github"
   },
-  "tools": [
-    "check_ai_bot_access",
-    "audit_ai_readiness",
-    "xray_ai_recommendations",
-    "generate_geo_fix_pack"
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://maoxunxing.com/ai/api/mcp/"
+    }
   ]
 }
