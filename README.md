@@ -1,5 +1,7 @@
 # GEO Citation X-Ray MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xingmxteam-geo-citation-xray-mcp-ba9d7fdc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xingmxteam-geo-citation-xray-mcp-ba9d7fdc)
+
 > **Find out why ChatGPT & Perplexity recommend your competitors — and fix it directly inside Claude Code or Cursor.**
 
 A free, hosted **Streamable HTTP MCP Server** + Web Console built for **Shopify / DTC stores** and **SaaS / Indie web products**.
